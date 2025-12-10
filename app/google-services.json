@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "134720129828",
+    "firebase_url": "https://post8-pmob-199-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8-pmob-199",
+    "storage_bucket": "post8-pmob-199.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134720129828:android:0fb76da0cad465c4df01b1",
+        "android_client_info": {
+          "package_name": "com.faizalputraramadhan.post_pmob8_199_faizal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzEWbblHN8dOPz7q9PZ5k0PTzHwT08laY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
